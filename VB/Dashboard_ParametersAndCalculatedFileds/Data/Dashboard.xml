@@ -4,9 +4,9 @@
   <DataSources>
     <SqlDataSource ComponentName="dashboardSqlDataSource1" DataProcessingMode="Client">
       <Name>SQL Data Source 1</Name>
-      <Connection Name="nwindConnection" ProviderKey="Access97">
+      <Connection Name="nwindConnection" ProviderKey="SQLite">
         <Parameters>
-          <Parameter Name="database" Value="..\..\Data\nwind.mdb" />
+          <Parameter Name="database" Value="..\..\Data\nwind.db" />
           <Parameter Name="read only" Value="1" />
           <Parameter Name="generateConnectionHelper" Value="false" />
         </Parameters>
@@ -23,8 +23,8 @@
           <Column Name="UnitPrice" />
           <Column Name="Quantity" />
           <Column Name="Discount" />
-          <Column Name="Extended Price" />
-          <Column Name="Sales Person" />
+          <Column Name="ExtendedPrice" />
+          <Column Name="FullName" />
         </Table>
       </Query>
       <ResultSchema>
@@ -40,8 +40,8 @@
             <Field Name="UnitPrice" Type="Decimal" />
             <Field Name="Quantity" Type="Int16" />
             <Field Name="Discount" Type="Single" />
-            <Field Name="Extended Price" Type="Decimal" />
-            <Field Name="Sales Person" Type="String" />
+            <Field Name="ExtendedPrice" Type="Decimal" />
+            <Field Name="FullName" Type="String" />
           </View>
         </DataSet>
       </ResultSchema>
